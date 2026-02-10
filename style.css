@@ -1,0 +1,87 @@
+.container1{
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+    background-color: white;
+    padding: 5px; 
+    background-color: aliceblue;  
+}
+
+.container2{
+    width: 300px;
+    padding: 25px;
+    margin: 10px auto;
+    background-color: rgb(1, 4, 94);
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.bot1{
+    width: 295px;
+    padding: 10px;
+    background-color: rgb(75, 75, 253);
+    color: white;
+    border: none;
+    border-radius: 30px;
+}
+
+.bot2{
+    width: 295px;
+    padding: 10px;
+    background-color: transparent;
+    border-color: rgb(115, 115, 254);
+    color: rgb(104, 104, 255);
+    border-radius: 30px;
+}
+
+.paragraph2{
+    color: rgb(223, 222, 222);
+}
+
+.paragraph1{
+    color: rgb(246, 246, 246);
+}
+
+.uppercase1{
+    color: blue;
+    background-color: aliceblue;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    font-size: xx-large;
+}
+
+.container4{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.context1{
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    color: white;
+    border: white;
+}
+
+input[type="text"],input[type="mobile number or email"],input[type="password"]{
+    width: 270px;
+    padding: 12px;
+    background-color: transparent;
+    color: rgb(254, 253, 253);
+    border-color: rgb(214, 212, 212);
+    border-radius: 30px;
+}
+
+.languages{
+    background-color: transparent;
+    color: rgb(191, 190, 190);
+    border: none;
+}
+
+
+
